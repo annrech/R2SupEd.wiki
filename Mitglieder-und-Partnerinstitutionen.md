@@ -4,6 +4,7 @@ Mitglieder und Partnerinstitutionen dieses Projekts sind dabei wie folgt:
 
 University of Graz, Institute Centre for Information Modelling - Austrian Centre for Digital Humanities
 https://informationsmodellierung.uni-graz.at/de/ 
+
 PostDoc A: project coordination and development, project lead, digital research coordination
 PraeDoc M: technical realization, data curation, web development, transcription, annotation
 Ass1: data curation, web development, transcription, annotation
@@ -17,9 +18,11 @@ Dissertation zu Suppliken am Reichshofrat unter der Regentschaft Rudolfs II.
 Teilbestand der Reichshofratsakten Rudolf II. bearbeitet
 
 Österreichisches Staatsarchiv 
+
 https://www.oesta.gv.at/
 1. Bestand der Reichshofratsakten zur Zeit Rudolfs II. - Digitalisate vorhanden
 
 Salzburger Landesarchiv
+
 https://www.salzburg.gv.at/themen/salzburg/landesarchiv
 2. Bestand der Reichshofratsakten zur Zeit Rudolfs II. - Digitalisate vorhanden
